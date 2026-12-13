@@ -2,8 +2,8 @@
   "defaults": {
     "our_revision": "lts",
     "fragments": true,
-    "ksu": { "branch": "dev", "tag": "", "commit": "233dc619bd3af48e7007864228655d8cbe3f6458" },
-    "nomount": { "branch": "dev", "tag": "", "commit": "f4a07b85dfa7ab891dda2d504a9337e813dc18e3" },
+    "ksu": { "branch": "dev", "tag": "", "commit": "8d5f83e6ec4edc1315d84340afe5c34d801cf0f6" },
+    "nomount": { "branch": "dev", "tag": "", "commit": "40c99379b46e271ed0bad8dac68718fdd74c73d4" },
     "guard": { "branch": "main", "tag": "", "commit": "e23b2d8661043c5ec99494bfac6094707897c122" },
     "bbrv3": true,
     "ntsync": true
