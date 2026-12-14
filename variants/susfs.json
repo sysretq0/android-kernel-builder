@@ -3,7 +3,7 @@
     "our_revision": "lts",
     "fragments": true,
     "ksu": { "branch": "dev-susfs", "tag": "", "commit": "6f53fa665f1cc6f1fef4306c9c1d502cc7931f4b" },
-    "nomount": { "branch": "dev", "tag": "", "commit": "40c99379b46e271ed0bad8dac68718fdd74c73d4" },
+    "nomount": { "branch": "dev", "tag": "", "commit": "ace2a66b2dac2e66ed39f442837ce6e02ab20a73" },
     "guard": { "branch": "main", "tag": "", "commit": "e23b2d8661043c5ec99494bfac6094707897c122" },
     "bbrv3": true,
     "ntsync": true,
