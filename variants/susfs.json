@@ -2,7 +2,7 @@
   "defaults": {
     "our_revision": "lts",
     "fragments": true,
-    "ksu": { "branch": "dev-susfs", "tag": "", "commit": "cf82e4a3c4f5080588c4a50efc6b23b7d33e3ec1" },
+    "ksu": { "branch": "dev-susfs", "tag": "", "commit": "542647bed75c043fcd327309e55eec13659f9fe4" },
     "nomount": { "branch": "dev", "tag": "", "commit": "423ab609f1c6119f45faae2b590d083765094ecf" },
     "guard": { "branch": "main", "tag": "", "commit": "966756166c77019b539da103765303181fdda42c" },
     "bbrv3": true,
@@ -15,8 +15,8 @@
     { "branch": "android13-5.15-lts", "manifest": "common-android13-5.15-lts", "kind": "build_sh", "extra": ["ntfs3"] },
     { "branch": "android14-5.15-lts", "manifest": "common-android14-5.15-lts", "kind": "kleaf", "extra": ["ntfs3"] },
     { "branch": "android14-6.1-lts", "manifest": "common-android14-6.1-lts", "kind": "kleaf", "extra": ["ntfs3"] },
-    { "branch": "android15-6.6-lts", "manifest": "common-android15-6.6-lts", "kind": "kleaf", "extra": ["ntfs3", "zswap"], "ksu": { "branch": "dev", "tag": "", "commit": "12a1fd1bb671198942e698df17183809c83e2b2b" } },
+    { "branch": "android15-6.6-lts", "manifest": "common-android15-6.6-lts", "kind": "kleaf", "extra": ["ntfs3", "zswap"], "ksu": { "branch": "dev", "tag": "", "commit": "1da3c5b2d30a30ba26d2a52acd7b41e11dbe6e18" } },
     { "branch": "android16-6.12-lts", "manifest": "common-android16-6.12-lts", "kind": "kleaf", "extra": ["ntfs3"] },
-    { "branch": "android17-6.18-lts", "manifest": "common-android17-6.18-lts", "kind": "kleaf", "extra": ["ntfs3"], "ksu": { "branch": "dev", "tag": "", "commit": "12a1fd1bb671198942e698df17183809c83e2b2b" } }
+    { "branch": "android17-6.18-lts", "manifest": "common-android17-6.18-lts", "kind": "kleaf", "extra": ["ntfs3"], "ksu": { "branch": "dev", "tag": "", "commit": "1da3c5b2d30a30ba26d2a52acd7b41e11dbe6e18" } }
   ]
 }
